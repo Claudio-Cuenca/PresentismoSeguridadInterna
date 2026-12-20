@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+build/
+
+# Base de datos embebida (modo local): no se versiona
+data/
+
+# Carpeta de preparación para subir a GitHub (la arma PUBLICAR.bat)
+subir-github/
+
+# Configuración y copias locales
+.env
+.env.local
+*.log
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
